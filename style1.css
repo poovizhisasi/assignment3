@@ -1,0 +1,89 @@
+.googlefonts {
+font-family: 'Times New Roman', Times, serif, cursive;
+font-weight: bolder; 
+}
+body{
+font-family: 'Times New Roman', Times, serif;
+}
+.header{
+display: flex;
+color:#040404fc;
+padding: 10px;
+text-align:center;
+margin-left: 40%;
+font-style:initial;
+
+}
+h1{
+background-color: rgb(7, 221, 207);
+font-family: 'Times New Roman', Times, serif;
+box-shadow: 5px 4px 0.5px rgb(210, 17, 65);
+background: linear-gradient(#d53535,#e3dfe2,#de1c1c);
+}
+.h2{
+  animation-direction:reverse;
+ font-size: x-large;
+ text-align: center;
+ padding-top: 5%;
+}
+.layout div{
+display: grid;
+justify-content:center;
+align-items:center;
+margin-top: -15%;
+}
+#imgside{
+
+grid-area: im1;
+
+overflow: hidden;
+
+background: linear-gradient();
+border-image: 6%;
+
+}
+#nav{
+position: sticky;
+overflow:hidden;
+background-color: #ff0000;
+
+}
+#nav a{
+float: right;
+color: #e43737;
+text-align: center;
+text-decoration: none;
+font-size: 19px;
+background-color: #f3efef;
+color: rgb(6, 37, 15);
+padding: 0.5%;
+margin-left: 3%;
+border-radius: 50%;
+}
+#nav a:hover{
+background-color: #18ac13;
+color: rgb(238, 246, 2);
+}
+#nav a.active{
+background-color: #909791;
+color: rgb(221, 14, 24);
+padding: 0.5%;
+margin-left: 3%;
+border-radius: 40%;
+}
+.layout
+{
+display: grid;
+padding-top: -5%;
+grid-template-columns: 3fr 3fr ;
+grid-template-rows: 10vh 80vh     ;
+grid-template-areas: "h h" " m im1 ";
+}
+
+.main{
+grid-area: m;
+}
+.footer {
+background-color: rgb(253, 0, 0);
+
+}

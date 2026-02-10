@@ -1,0 +1,114 @@
+
+.googlefonts {
+font-family: "Playwrite DK Loopet", cursive;
+font-weight: bolder; 
+}
+body{
+font-family: sans-serif;
+}
+.header{
+display: flex;
+color:#1ea30d;
+background-color: rgb(126, 54, 104);
+padding: 10px;
+margin-bottom: -2%;
+text-align:center;
+text-shadow: 8px 2px 5px rgba(2, 1, 7, 0.5), -8px 2px 3px #444242;
+}
+h1{
+background-color: blueviolet;
+font-family: 'Courier New', Courier, monospace;
+box-shadow: 5px 4px 0.5px rgb(148, 132, 148);
+background: linear-gradient(#160215,#912077,#3f0c2c);
+}
+
+.h2 {
+  position: relative;
+  width: 120px;
+  margin-top:1%;
+  background-color: rgb(180, 171, 171);
+  animation-name: portfolioname;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  border-radius: 25%;
+  border-color: #160215;
+ }
+
+@keyframes portfolioname {
+  from {background-color: rgb(224, 100, 18);background-color: rgb(28, 204, 22);background-color: rgb(10, 32, 90);}
+  to {background-color: rgb(192, 28, 129);}
+  10%{background-color:yellow; left:250px;}
+}
+
+.layout div{
+display: grid;
+justify-content:center;
+align-items:center;
+margin-top: -15%;
+}
+#imgside{
+
+grid-area: im1;
+background-color: blueviolet;
+overflow: hidden;
+box-shadow: 5px 4px 0.5px rgb(32, 7, 25);
+background: linear-gradient(#bac9a8,#8d5e82,#680d4a);
+border-image: 6%;
+border-color: #360725;
+}
+#nav{
+position: sticky;
+overflow: hidden;
+background-color: #c4b5bf;
+
+}
+#nav a{
+float: right;
+color: #e43737;
+text-align: center;
+text-decoration: none;
+font-size: 17px;  
+background-color: #a7a6a6;
+color: rgb(6, 37, 15);
+padding: 0.5%;
+margin-left: 3%;
+border-radius: 45%;
+}
+#nav a:hover {
+background-color: #ac8813;
+color: rgb(143, 7, 7);  
+}
+#nav a.active{
+background-color: #979095;
+color: rgb(221, 14, 24);
+padding: 0.5%;
+margin-left: 3%;
+border-radius: 40%;
+}
+.layout
+{
+display: grid;
+padding-top: -5%;
+grid-template-columns: 3fr 3fr ;
+grid-template-rows: 10vh 80vh     ;
+grid-template-areas: "h h" " m im1 ";
+text-align: center;
+
+
+}
+
+.main{
+grid-area: m;
+text-align:center;border-color: #160215;
+box-shadow: 5px 4px 0.5px rgb(32, 7, 25);
+
+
+}
+.footer {
+background-color: rgb(126, 54, 104);
+
+}
+
+
+
+
